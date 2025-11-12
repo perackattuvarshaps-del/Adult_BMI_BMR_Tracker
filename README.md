@@ -4,7 +4,7 @@
 A python project to calculate BMI (Body Mass Index) and BMR (Basal Metabolic Rate).
 
 ## BMI
-=======
+
 Calculates Body Mass Index to check weight status and health category.
 Provides short advice based on the BMI result.
 
@@ -14,9 +14,9 @@ BMI = weight (kg) / (height (m))²
 
 --------------------------------------------------------------------------
 
-## BMR
-=======
-BMR (Basal Metabolic Rate) is the calories your body needs at rest to keep you alive.
+## BMR  
+
+  BMR (Basal Metabolic Rate) is the calories your body needs at rest to keep you alive.
 
 
 **Formula (Mifflin–St Jeor Equation):**
@@ -29,8 +29,11 @@ BMR (Basal Metabolic Rate) is the calories your body needs at rest to keep you a
 ==================
 
 Your BMI : 23.01 kg/m^2
+
 BMI category : normal
+
 Weight is within the normal recommended weight.
+
 Maintain your weight with adequate exercise.
 
 Your BMR : 1119.0 kcal/day
